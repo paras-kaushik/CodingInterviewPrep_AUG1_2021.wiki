@@ -1,1 +1,3 @@
-Welcome to the CodingInterviewPrep_AUG1_2021 wiki!
+# Notes for Coding Interview Prep
+## Index
+1. Segment Trees
